@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = [
+members = ["projects/2025/day-5", 
     "projects/2025/day-4",
     "projects/2025/day-3",
     "common",

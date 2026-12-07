@@ -13,3 +13,8 @@
 # MSVC Windows builds of rustc generate these, which store debugging information
 *.pdb
 
+
+# C++ / CMake
+build/
+.cache/
+compile_commands.json
